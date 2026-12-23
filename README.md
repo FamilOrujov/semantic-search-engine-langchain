@@ -33,7 +33,7 @@
 
 ## Overview
 
-I started this project with a clear goal, to build a robust document retrieval system that runs locally. I needed to query my personal archives without exposing data to external APIs. This application represents the culmination of that effort, a streamlined RAG system that uses semantic understanding to find relevant info.
+I started this project with a clear goal, to build a robust document retrieval system that runs locally. I needed to query my personal archives without exposing data to external APIs. This application represents the culmination of that effort, a streamlined RAG system that uses semantic understanding to find relevant info
 
 I prioritized a modular design. The backend logic resides in `src/rag_engine.py`, it handles document processing and vector retrieval. I built the frontend with Streamlit in `src/app.py` to provide a clean and responsive interface.
 
